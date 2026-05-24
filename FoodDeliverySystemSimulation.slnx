@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="FoodDeliverySystemSimulation.vcxproj" Id="d4261625-0614-4461-87a4-a5d168f62c5f" />
+</Solution>
